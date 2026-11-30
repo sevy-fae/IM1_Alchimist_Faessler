@@ -167,6 +167,26 @@ h3 {
     margin: 0;
 }
 
+/* Semantische Tags: Browser-Standardabstände entfernen */
+figure,
+blockquote,
+hgroup {
+    margin: 0;
+}
+
+/* Bildunterschrift wie Fliesstext */
+figcaption {
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    font-size: 12pt;
+    color: var(--text);
+}
+
+/* <address> ist standardmässig kursiv */
+address {
+    font-style: normal;
+}
+
 /*Fliesstext*/
 p {
     font-family: "Outfit", sans-serif;
